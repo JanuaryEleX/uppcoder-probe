@@ -1,0 +1,15 @@
+{
+  "name": "uppcoder-probe",
+  "version": "1.0.0",
+  "description": "Minimal uptime probe for watching Uppcoder Spark free-tier stability",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
